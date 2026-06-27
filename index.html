@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Membership Form</title>
+    <label for="name">Name:</label>
+</head>
+<body>
+    <h2>Library Membership Form</h2>
+    <form>
+        <label for="fullname">Full Name *</label><br>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+
+        <label for="email">Email Address *</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for Membership Type">Membership Type *</label><br>
+        <input type="radio" id="student" name="membership">
+        <label for="student">Student</label><br>
+
+        <input type="radio" id="staff" name="membership">
+        <label for="staff">Staff</label><br>
+
+        <input type="radio" id="public" name="membership">
+        <label for="public">Public</label><br><br>
+
+        <label>Preferred Genres</label><br>
+        <input type="checkbox" id="fiction">
+        <label for="fiction">Fiction</label>
+        <input type="checkbox" id="science">
+        <label for="science">Science</label>
+        <input type="checkbox" id="history">
+        <label for="history">History</label>
+        <br><br>
+
+
+        <label for="country">Country</label><br>
+        <select id="country">
+            <option>Kenya</option>
+            <option>Uganda</option>
+            <option>Tanzania</option>
+            <option>Rwanda</option>
+        </select>
+        <br><br>
+        <label for="comments">Additional Comments</label><br>
+        <textarea id="comments" rows="4" cols="50"></textarea><br><br>
+        <br><br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+    
+</body>
+</html>
